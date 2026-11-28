@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muskan | Digital Marketing Portfolio</title>
+<meta name="description" content="Portfolio of Muskan, digital marketing learner from Kurukshetra: SEO, social media, Meta Ads, GA4 and Google Search Console.">
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Poppins:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f4eedf;--paper:#fffdf7;--ink:#17211d;--green:#0b5c43;--sun:#f2b824}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 16px/1.65 Poppins,Kalam,sans-serif}
+html[data-lang=en] .hi,html[data-lang=hi] .en{display:none}
+a{color:var(--green)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{max-width:1040px;margin:auto;padding:0 20px}
+nav.wrap{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;padding-top:20px;padding-bottom:12px}
+nav b{font:700 28px Kalam,cursive;color:var(--green);margin-right:auto}
+nav a{text-decoration:none;color:var(--ink);font-weight:500}
+button{font:500 14px Poppins,Kalam,sans-serif;background:var(--green);color:#fff;border:0;border-radius:99px;padding:8px 18px;cursor:pointer}
+.stage{display:grid;grid-template-columns:1fr 340px 1fr;grid-template-rows:repeat(3,150px);align-items:center;gap:0 24px;padding-top:12px}
+.photo{grid-column:2;grid-row:1/4;height:450px;border-radius:170px 170px 24px 24px;background:var(--green);overflow:hidden;position:relative;display:grid;place-items:center}
+.photo span{font:700 170px Kalam,cursive;color:var(--cream)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.float{display:flex;flex-direction:column;align-items:center;gap:6px;font:700 22px/1.3 Kalam,cursive;text-align:center}
+svg{width:64px;height:64px;fill:none;stroke:var(--green);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.a{grid-area:1/1;transform:rotate(-6deg)}.b{grid-area:2/1;transform:translateX(30px) rotate(4deg)}.c{grid-area:3/1;transform:rotate(-3deg)}
+.d{grid-area:1/3;transform:rotate(5deg)}.e{grid-area:2/3;transform:translateX(-30px) rotate(-4deg)}.f{grid-area:3/3;transform:rotate(3deg)}
+.f svg{fill:var(--sun)}
+.title{text-align:center;padding:28px 0 56px}
+h1{font-size:clamp(46px,10vw,104px);font-weight:800;line-height:1;letter-spacing:-.03em}
+h1 em{display:block;font-style:normal;color:var(--green)}
+.title p{font:400 24px/1.4 Kalam,cursive;margin:16px 0}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;border-radius:99px;padding:12px 28px;font-weight:500}
+section{padding:56px 0}
+h2{font-size:34px;line-height:1.25;color:var(--green);margin-bottom:24px}
+.about p{max-width:62ch;font-size:19px}
+.skills{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.skills h3{font-size:21px;margin:8px 0 4px}
+.tools{margin-top:36px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.tools span.chip{border:2px dashed var(--green);border-radius:10px;padding:6px 16px;font-weight:500}
+.note{background:var(--paper);border-radius:6px 24px 8px 20px;padding:12px 28px;box-shadow:6px 8px 0 #0b5c4322}
+.edu{list-style:none}
+.edu li{padding:20px 0}
+.edu li+li{border-top:2px dashed #0b5c4355}
+.edu h3{font-size:20px}
+footer{background:var(--green);color:var(--cream);margin-top:40px;padding:56px 0 32px}
+footer h2,footer a{color:var(--cream)}
+.links{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;overflow-wrap:anywhere}
+.links small{display:block;opacity:.8}
+.copy{margin-top:40px;font-size:14px;opacity:.8}
+@media(max-width:800px){
+.stage{grid-template-columns:repeat(3,1fr);grid-template-rows:auto;gap:18px 8px}
+.photo{grid-column:1/-1;grid-row:1;width:min(100%,320px);height:400px;justify-self:center}
+.float{grid-area:auto;font-size:17px;transform:none}svg{width:48px;height:48px}
+.skills,.links{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav class="wrap"><b>Muskan</b>
+<a href="#about"><span class="en">About</span><span class="hi" lang="hi">परिचय</span></a><a href="#skills"><span class="en">Skills</span><span class="hi" lang="hi">स्किल्स</span></a><a href="#education"><span class="en">Education</span><span class="hi" lang="hi">पढ़ाई</span></a><a href="#contact"><span class="en">Contact</span><span class="hi" lang="hi">संपर्क</span></a>
+<button type="button" id="lang" aria-label="Change language / भाषा बदलें">हिंदी</button></nav>
+<header class="wrap">
+<div class="stage">
+<div class="photo"><span aria-hidden="true">M</span><img src="images/photo.png" alt="Muskan" onerror="this.remove()"></div>
+<div class="float a"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="20" cy="20" r="13"/><path d="m30 30 12 12"/></svg><p><span class="en">Better visibility</span><span class="hi" lang="hi">बेहतर पहचान</span></p></div>
+<div class="float b"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 19v10h7l21 11V8L13 19zM13 29l4 13h6l-4-11M40 18v12"/></svg><p><span class="en">Social media</span><span class="hi" lang="hi">सोशल मीडिया</span></p></div>
+<div class="float c"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 42h36M11 42V31M23 42V24M35 42V16M8 22 20 13l8 4L42 5M33 5h9v9"/></svg><p><span class="en">Track with GA4</span><span class="hi" lang="hi">GA4 से ट्रैकिंग</span></p></div>
+<div class="float d"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="22" cy="26" r="18"/><circle cx="22" cy="26" r="11"/><circle cx="22" cy="26" r="4"/><path d="M22 26 42 6M34 6h8v8"/></svg><p><span class="en">Right audience</span><span class="hi" lang="hi">सही ऑडियंस</span></p></div>
+<div class="float e"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40l4-12L34 6l8 8-22 22zM28 12l8 8"/></svg><p><span class="en">Search Console</span><span class="hi" lang="hi">Search Console</span></p></div>
+<div class="float f"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 34c0-6-7-9-7-17a14 14 0 0 1 28 0c0 8-7 11-7 17zM18 40h12M21 45h6"/></svg><p><span class="en">Smart ideas</span><span class="hi" lang="hi">नए आइडिया</span></p></div>
+</div>
+<div class="title">
+<h1>Digital <em>Marketing</em></h1>
+<p><span class="en">Hi, I am Muskan from Kurukshetra. More than posts, it is a plan for growth.</span><span class="hi" lang="hi">नमस्ते, मैं कुरुक्षेत्र से मुस्कान हूँ। सिर्फ़ पोस्ट नहीं, ग्रोथ का प्लान।</span></p>
+<a class="btn" href="mailto:muskanbittan08@gmail.com"><span class="en">Contact me</span><span class="hi" lang="hi">मुझसे संपर्क करें</span></a>
+</div>
+</header>
+<main class="wrap">
+<section class="about" id="about"><h2><span class="en">About me</span><span class="hi" lang="hi">मेरे बारे में</span></h2>
+<p><span class="en">I am Muskan, a digital marketing student at Digi Maniac, Kurukshetra. I work with SEO, social media and Meta Ads, and I use GA4 and Google Search Console. I enjoy turning ideas into content that reaches the right people, and I am keen to keep learning and grow in this field.</span><span class="hi" lang="hi">मैं मुस्कान हूँ और Digi Maniac, कुरुक्षेत्र से डिजिटल मार्केटिंग सीख रही हूँ। मुझे SEO, सोशल मीडिया और Meta Ads का काम आता है, और मैं GA4 व Google Search Console इस्तेमाल करती हूँ। मुझे आइडिया को ऐसे कंटेंट में बदलना पसंद है जो सही लोगों तक पहुँचे। मैं इस क्षेत्र में लगातार सीखना और आगे बढ़ना चाहती हूँ।</span></p></section>
+<section id="skills"><h2><span class="en">Skills</span><span class="hi" lang="hi">स्किल्स</span></h2><ul class="skills"><li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="20" cy="20" r="13"/><path d="m30 30 12 12"/></svg><h3><span class="en">SEO</span><span class="hi" lang="hi">SEO</span></h3><p><span class="en">Helping websites and content get found on search engines.</span><span class="hi" lang="hi">वेबसाइट और कंटेंट को सर्च इंजन पर ऊपर लाने में मदद।</span></p></li><li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 19v10h7l21 11V8L13 19zM13 29l4 13h6l-4-11M40 18v12"/></svg><h3><span class="en">Social media</span><span class="hi" lang="hi">सोशल मीडिया</span></h3><p><span class="en">Planning content and managing social media pages.</span><span class="hi" lang="hi">कंटेंट प्लान करना और सोशल मीडिया पेज संभालना।</span></p></li><li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="22" cy="26" r="18"/><circle cx="22" cy="26" r="11"/><circle cx="22" cy="26" r="4"/><path d="M22 26 42 6M34 6h8v8"/></svg><h3><span class="en">Meta Ads</span><span class="hi" lang="hi">Meta Ads</span></h3><p><span class="en">Running ads on Facebook and Instagram for the right audience.</span><span class="hi" lang="hi">सही ऑडियंस के लिए Facebook और Instagram पर विज्ञापन चलाना।</span></p></li></ul>
+<div class="tools"><b><span class="en">Tools</span><span class="hi" lang="hi">टूल्स</span></b><span class="chip">Google Analytics 4</span><span class="chip">Google Search Console</span></div></section>
+<section id="education"><h2><span class="en">Education</span><span class="hi" lang="hi">पढ़ाई</span></h2><ul class="edu note">
+<li><h3><span class="en">Digital Marketing course</span><span class="hi" lang="hi">डिजिटल मार्केटिंग कोर्स</span></h3><p><span class="en">Digi Maniac, Kurukshetra. Currently studying.</span><span class="hi" lang="hi">Digi Maniac, कुरुक्षेत्र। अभी जारी है।</span></p></li>
+<li><h3><span class="en">Class 12th, CBSE</span><span class="hi" lang="hi">12वीं कक्षा, CBSE</span></h3><p><span class="en">86%, session 2022-23</span><span class="hi" lang="hi">86%, सत्र 2022-23</span></p></li></ul></section>
+</main>
+<footer id="contact"><div class="wrap"><h2><span class="en">Let's connect</span><span class="hi" lang="hi">आइए जुड़ें</span></h2>
+<ul class="links">
+<li><small>Email</small><a href="mailto:muskanbittan08@gmail.com">muskanbittan08@gmail.com</a></li>
+<li><small>Website</small><a href="https://bymuskan.in">bymuskan.in</a></li>
+<li><small>Instagram</small><a href="https://www.instagram.com/hey_mus.kan/">hey_mus.kan</a></li>
+<li><small>Facebook</small><a href="https://www.facebook.com/profile.php?id=61595811549853">hey muskan</a></li>
+<li><small>Pinterest</small><a href="https://in.pinterest.com/hey_muskan/">hey_muskan</a></li>
+<li><small><span class="en">Languages</span><span class="hi" lang="hi">भाषाएँ</span></small><span class="en">Hindi, English</span><span class="hi" lang="hi">हिंदी, अंग्रेज़ी</span></li>
+</ul><p class="copy">© 2026 Muskan</p></div></footer>
+<script>
+var b=document.getElementById('lang'),r=document.documentElement;
+b.onclick=function(){var h=r.dataset.lang==='en';r.dataset.lang=r.lang=h?'hi':'en';b.textContent=h?'English':'हिंदी'};
+</script>
+</body>
+</html>
